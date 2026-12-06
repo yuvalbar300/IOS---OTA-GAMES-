@@ -17,13 +17,13 @@
             <key>metadata</key>
             <dict>
                 <key>bundle-identifier</key>
-                <string>com.Scarlett.work.CounterFlame</string>
+                <string>com.ScarletWork.CounterFlame</string>
                 <key>bundle-version</key>
-                <string>1.0</string>
+                <string>1.4.1</string>
                 <key>kind</key>
                 <string>software</string>
                 <key>title</key>
-                <string>Counter Flame</string>
+                <string>CounterFlame</string>
             </dict>
         </dict>
     </array>
