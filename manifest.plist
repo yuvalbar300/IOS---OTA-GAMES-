@@ -11,7 +11,7 @@
                     <key>kind</key>
                     <string>software-package</string>
                     <key>url</key>
-                    <string>IPA_DIRECT_DOWNLOAD_URL</string>
+                    <string>https://github.com/yuvalbar300/IOS---OTA-GAMES-/releases/download/v1.0/CounterFlame_1.4.1_1796572833.ipa</string>
                 </dict>
             </array>
             <key>metadata</key>
